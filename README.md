@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/icon.png" width="128" alt="SwitchToKVM icon"></p>
+
 # SwitchToKVM
 
 [![Release](https://img.shields.io/github/v/release/Seszele/switch-to-kvm)](https://github.com/Seszele/switch-to-kvm/releases/latest)
@@ -5,8 +7,6 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A small Windows tray app that changes your monitor's input when you press your USB switch. With it, a plain USB switch and one monitor work more or less like a KVM.
-
-![Pressing the USB switch changes the monitor input](https://github.com/user-attachments/assets/ac96537d-e803-4cae-9bf1-2a34c1618c67)
 
 ## How it works
 
@@ -25,11 +25,7 @@ Why not just buy a KVM switch? Good ones for high resolution and high refresh ra
 
 ## Install
 
-```
-winget install SwitchToKVM.SwitchToKVM
-```
-
-Or grab the installer from [Releases](https://github.com/Seszele/switch-to-kvm/releases/latest).
+Grab the installer from [Releases](https://github.com/Seszele/switch-to-kvm/releases/latest).
 
 ## Setup
 
